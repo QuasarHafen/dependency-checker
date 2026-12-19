@@ -13,7 +13,11 @@ ENV MC_VERSION=26.3 \
     SIDE=server \
     CHECK_OPTIONAL=false \
     LOOKUP=true \
+    UPDATE_SCOPE=deps \
     MODE=check \
-    ALLOW_BETA=false
+    ALLOW_BETA=false \
+    ALLOW_DOWNGRADE=false \
+    BACKUP_DIR=/backup \
+    FORCE=false
 
 ENTRYPOINT ["/usr/local/bin/dependency-checker.sh"]
